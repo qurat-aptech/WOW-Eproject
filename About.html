@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script> 
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"rel="stylesheet"/>
+
+
+</head>
+<style>
+ /* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  background: linear-gradient(135deg, #000000, #3d3d3d, #1a1a1a) !important;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.6);
+}
+
+/* Brand name */
+.navbar-brand {
+  font-family: 'Georgia', serif;
+  font-size: 28px;
+  font-weight: bold;
+  color: #f8f9fa !important;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #ffc107 !important; /* golden hover */
+}
+
+/* Navbar links */
+.navbar-nav .nav-link {
+  font-size: 18px;
+  margin-right: 15px;
+  color: #ddd !important;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Hover underline animation */
+.navbar-nav .nav-link::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #ffc107;
+  transition: width .3s;
+  margin-top: 3px;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #fff !important;
+}
+
+/* Active link */
+.navbar-nav .nav-link.active {
+  color: #ffc107 !important;
+  font-weight: bold;
+}
+
+/* Search bar input */
+.form-control {
+  border-radius: 20px;
+  padding: 8px 15px;
+  border: 1px solid #555;
+}
+
+.form-control:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(255, 193, 7, 0.7);
+  border-color: #ffc107;
+}
+
+/* Search button */
+.btn-outline-success {
+  border-radius: 20px;
+  border-color: #ffc107;
+  color: #ffc107;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-success:hover {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.about-banner {
+  position: relative;
+  background: url('../IMAGES/banner.jpg') center/cover no-repeat;
+  min-height: 70vh;         /* Banner height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Overlay for better text visibility */
+.about-banner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Dark transparent overlay */
+  z-index: 1;
+}
+
+.about-banner .container {
+  position: relative;
+  z-index: 2; /* Text above overlay */
+}
+
+.about-banner h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.about-banner p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #ddd;
+}
+
+.about-banner .btn {
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 30px;
+}
+
+/* About Seven Wonders Section */
+.about-detail {
+  background-color: #f8f9fa; /* halka grey background */
+}
+
+.about-detail h2 {
+  color: #333;              /* dark heading */
+  font-size: 2.2rem;
+}
+
+.about-detail p {
+  color: #555;              /* halka grey text */
+  line-height: 1.7;
+  font-size: 1.1rem;
+}
+
+.about-detail img {
+  object-fit: cover;        /* image crop ho kar fit ho jaye */
+  border: 5px solid #fff;   /* white border */
+}
+
+.about-detail .btn-warning {
+  border-radius: 30px;      /* gol button */
+  font-weight: bold;
+  padding: 10px 25px;
+  transition: 0.3s ease;
+}
+
+.about-detail .btn-warning:hover {
+  background-color: #e67e22; /* hover pe orange shade */
+  color: #fff;
+}
+
+/* Footer Section */
+footer {
+  background: #111; /* thoda aur dark background */
+}
+
+footer h4 {
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+/* Footer Cards */
+footer .card {
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+footer .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+
+footer .card img {
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+footer .card-body {
+  background: rgba(255, 255, 255, 0.05); /* halki transparency */
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+footer .card-title {
+  color: #f39c12; /* orange title */
+  font-weight: bold;
+}
+
+footer .card-text {
+  font-size: 0.95rem;
+  color: #ddd;
+}
+
+/* Our Story Section */
+.our-story {
+  background: #f8f9fa; /* halka grey background */
+  padding: 60px 0;
+}
+
+.our-story h2 {
+  font-size: 2.2rem;
+  color: #333;
+  position: relative;
+}
+
+/* Subscribe Section */
+.subscribe {
+  background: linear-gradient(135deg, #f39c12, #e67e22); /* orange gradient */
+  color: #fff;
+}
+
+.subscribe h2 {
+  font-size: 2.2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.subscribe p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.subscribe .form-control {
+  height: 55px;
+  border-radius: 30px;
+  padding: 0 20px;
+  border: none;
+  outline: none;
+}
+
+.subscribe .form-control:focus {
+  box-shadow: 0 0 8px rgba(255, 193, 7, 0.8);
+}
+
+.subscribe button {
+  border-radius: 30px;
+  font-weight: bold;
+  padding: 10px 25px;
+  transition: all 0.3s ease;
+}
+
+.subscribe button:hover {
+  background: #d68910;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Footer Section */
+footer {
+  background: #111; /* dark black */
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+}
+
+footer p {
+  margin: 0;
+  color: #bbb; /* halka grey text */
+}
+
+footer .footer-links a {
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+footer .footer-links a:hover {
+  color: #f39c12; /* bright orange on hover */
+  transform: translateY(-2px);} /* thoda l*
+
+  /* Footer Section */
+footer {
+  background: #111; /* dark black */
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+}
+
+footer p {
+  margin: 0;
+  color: #bbb; /* halka grey text */
+}
+
+footer .footer-links a {
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+footer .footer-links a:hover {
+  color: #f39c12; /* bright orange on hover */
+  transform: translateY(-2px);
+ }
+
+  footer .footer-links {
+  margin-top: 10px;
+}
+
+/* Footer Section */
+.site-footer {
+  background: linear-gradient(135deg, #000000, #434343); /* same as navbar option 1 */
+  color: #ddd;
+  padding: 40px 0;
+  font-size: 15px;
+}
+
+.site-footer h5 {
+  color: #fff;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.site-footer p {
+  color: #bbb;
+  line-height: 1.6;
+}
+
+/* Quick Links */
+.site-footer .list-unstyled li {
+  margin-bottom: 10px;
+}
+/* Quick Links */
+.site-footer .list-unstyled li {
+  margin-bottom: 10px;
+}
+
+.site-footer .list-unstyled a {
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.site-footer .list-unstyled a:hover {
+  color: #ffc107; /* golden hover */
+}
+
+/* Contact Info Icons */
+.site-footer i {
+  color: #ffc107;
+  margin-right: 8px;
+}
+
+/* Social Icons */
+.site-footer .social-icons a {
+  color: #bbb;
+  font-size: 18px;
+  margin-right: 12px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.site-footer .social-icons a:hover {
+  color: #ffc107;
+  transform: scale(1.2);
+}
+
+/* Divider Line */
+.site-footer hr {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Bottom Text */
+.site-footer .text-center p {
+  color: #aaa;
+  margin-top: 15px;
+}
+</style>
+
+<body>
+
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold fs-4" href="#">World of Seven Wonders</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="history.html">History</a></li>
+        <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+        <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+      
+      </ul>
+
+      <!-- Search bar -->
+      <form class="d-flex" onsubmit="searching(); return false;">
+        <input class="form-control me-2" type="search" placeholder="Search..." id="text">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<div id="result" class="text-danger text-center mt-2"></div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  const products = {
+    "home": "home.html",
+    "about": "about.html",
+    "contact": "contact.html",
+    "history": "history.html",
+    "feedback": "feedback.html",
+    "booking": "booking.html"
+  };
+
+  function searching() {
+    let input = document.getElementById("text").value.toLowerCase().trim();
+    if (products[input]) {
+      window.location.href = products[input];
+    } else {
+      document.getElementById("result").innerHTML = "Page NOT FOUND!";
+    }
+  }
+</script>
+
+<!-- Banner Section -->
+<section class="about-banner d-flex align-items-center text-center text-white" style="background: url('../IMAGES/banner.jpg') center/cover no-repeat; min-height: 70vh;">
+  <div class="container">
+    <div class="row">
+      <div class="col-12 text-white">
+        <h1 class="display-4 fw-bold">About Us</h1>
+        <p class="lead mb-4">Learn more about our journey, values, and mission to deliver the best cars worldwide.</p>
+        <a href="#about-detail" class="btn btn-warning btn-lg">Explore More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="about-detail" class="py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Left Side Image -->
+      <div class="col-md-6 mb-4 mb-md-0">
+        <img src="../IMAGES/seven wonder.jpg" alt="Seven Wonders of the World" 
+             class="img-fluid rounded shadow" 
+             style="width: 500px; height:400px;">
+      </div>
+
+      <!-- Right Side Text -->
+      <div class="col-md-6 text-center text-md-start">
+        <h2 class="fw-bold mb-3">The Seven Wonders of the World</h2>
+        <p class="mb-4">
+          The Seven Wonders of the World represent some of humanity’s greatest achievements
+          in architecture, culture, and history. From the timeless beauty of the Taj Mahal in
+          India to the incredible Great Wall of China, each wonder tells its own story of
+          civilization and legacy. These wonders are not only breathtaking to see but also
+          remind us of the creativity, strength, and vision of people across the ages.
+        </p>
+
+        <!-- Hidden Paragraph -->
+        <p id="extraText" class="mb-4 d-none">
+          Other wonders include Machu Picchu in Peru, Chichen Itza in Mexico, Christ the Redeemer
+          in Brazil, and Petra in Jordan. Together, these landmarks showcase the diversity and
+          brilliance of cultures around the world.
+        </p>
+
+        <a href="#" id="readMoreBtn" class="btn btn-warning btn-lg">Read More</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const btn = document.getElementById("readMoreBtn");
+    const extraText = document.getElementById("extraText");
+
+    btn.addEventListener("click", function(e) {
+      e.preventDefault();
+
+      // Toggle paragraph
+      if (extraText.classList.contains("d-none")) {
+        extraText.classList.remove("d-none");
+        btn.textContent = "Read Less"; // button text change
+      } else {
+        extraText.classList.add("d-none");
+        btn.textContent = "Read More";
+      }
+    });
+  });
+</script>
+
+
+<!-- Footer Section -->
+<footer class="bg-dark text-white py-5">
+  <div class="container">
+    
+    <!-- Members Heading -->
+    <div class="text-center mb-4">
+      <h4 class="fw-bold text-warning">The Wonders at a Glance</h4>
+    </div>
+
+    <!-- Footer Cards -->
+    <div class="row g-4">
+      
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 bg-secondary text-white border-0 shadow">
+          <img src="../IMAGES/card 1.jpg" class="card-img-top" alt="Taj Mahal" style="height: 200px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">Taj Mahal</h5>
+            <p class="card-text">
+              A symbol of love built in Agra, India, and one of the most admired architectural wonders.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-4">
+        <div class="card h-100 bg-secondary text-white border-0 shadow">
+          <img src="../IMAGES/card 2.jpg" class="card-img-top" alt="Great Wall" style="height: 200px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">Great Wall of China</h5>
+            <p class="card-text">
+              A massive wall stretching thousands of miles across China, built for protection.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-4">
+        <div class="card h-100 bg-secondary text-white border-0 shadow">
+          <img src="../IMAGES/card 3.jpg" class="card-img-top" alt="Machu Picchu" style="height: 200px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">Machu Picchu</h5>
+            <p class="card-text">
+              An ancient Incan city located high in the Andes mountains of Peru.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Our Story Section -->
+<section class="our-story py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Left Content -->
+      <div class="col-md-6">
+        <h2 class="fw-bold mb-3">Our Story</h2>
+        <p>
+          The Seven Wonders of the World have always been a symbol of human creativity, 
+          culture, and history. Through this website, we aim to bring these magnificent 
+          places closer to people across the globe. 
+        </p>
+        <p>
+          From the majestic Taj Mahal in India to the breathtaking Machu Picchu in Peru, 
+          every wonder tells a unique story of ancient civilizations, dedication, and 
+          timeless beauty. Our mission is to preserve their legacy and inspire the world 
+          with their history.
+        </p>
+        <a href="contact.html" class="btn btn-warning btn-lg mt-3">Join Our Journey</a>
+      </div>
+
+      <!-- Right Image -->
+      <div class="col-md-6 text-center">
+        <img src="../IMAGES/seven wonder.jpg" alt="Our Story" 
+             class="img-fluid rounded shadow" style="height: 400px; object-fit: cover;">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Subscribe Section -->
+<section class="subscribe py-5 bg-orange text-center">
+  <div class="container">
+    <h2 class="fw-bold mb-3">Stay Connected</h2>
+    <p class="mb-4">Subscribe to get the latest updates about the Seven Wonders.</p>
+
+    <form id="subscribeForm" class="row justify-content-center g-2">
+      <div class="col-md-6 col-lg-4">
+        <input type="email" id="subscribeEmail" class="form-control" placeholder="Enter your email" required>
+      </div>
+      <div class="col-auto">
+        <button type="submit" class="btn btn-warning btn-lg">Subscribe</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ✅ Script -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    let form = document.getElementById("subscribeForm");
+    let emailInput = document.getElementById("subscribeEmail");
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault(); // form reload hone se roka
+
+      let email = emailInput.value.trim();
+      let emailRegex = /^[\w.-]+@[\w.-]+\.\w{2,}$/;
+
+      if (!emailRegex.test(email)) {
+        alert("Please enter a valid email address.");
+        return;
+      }
+
+      alert("Thank you for subscribing!\nUpdates will be sent to: " + email);
+
+      emailInput.value = ""; // clear field
+    });
+  });
+</script>
+
+<!-- Footer Section -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row">
+          <!-- About -->
+          <div class="col-md-4 mb-4">
+            <h5>About Us</h5>
+            <p>
+              7Wonders.org is your guide to explore the world’s most iconic
+              monuments. Discover history, culture, and the beauty of the New
+              Seven Wonders of the World.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="col-md-4 mb-4">
+            <h5>Quick Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-dec">Home</a></li>
+              <li><a href="#" class="text-dec">History</a></li>
+              <li><a href="#" class="text-dec">Booking</a></li>
+              <li><a href="#" class="text-dec">Feedback</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="col-md-4 mb-4">
+            <h5>Contact</h5>
+            <p><i class="fas fa-map-marker-alt"></i> New Karachi, Pakistan</p>
+            <p><i class="fas fa-envelope"></i> info@7wonders.org</p>
+            <p><i class="fas fa-phone"></i> +92 9876543210</p>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <hr />
+        <div class="text-center">
+          <p class="mb-0">© 2025 7Wonders.org | All Rights Reserved</p>
+        </div>
+      </div>
+    </footer>
+</body>
+</html>

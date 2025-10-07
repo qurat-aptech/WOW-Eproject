@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wonders of World</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+       <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+
+    <!-- Logo (Left) -->
+     <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="../IMAGES/Black Personal Name Initials Typography Logo Design.png" alt="Logo" width="80"  height="80"  class="d-inline-block align-text-top me-2" style="border-radius: 50%; object-fit: cover;">
+      
+   
+    </a>
+
+
+    <!-- Mobile Toggle Button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Content -->
+    <div class="collapse navbar-collapse" id="navbarContent">
+
+      <!-- Links in Center -->
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+
+    
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+
+        
+        <li class="nav-item">
+          <a class="nav-link" href="#">Booking</a>
+        </li>
+
+        
+        <li class="nav-item">
+          <a class="nav-link" href="woww.html">History</a>
+        </li>
+
+        
+        <li class="nav-item">
+          <a class="nav-link" href="#">Feedback</a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+      </ul>
+
+      <!-- Search on Right -->
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search">
+        <button class="btn btn-outline-light" type="submit">Search</button>
+      </form>
+
+    </div>
+  </div>
+</nav>
+    
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Explore the 7 Wonders of the World</h1>
+        <p>The World's Most Amazing Places Await You</p>
+        <a href="#cards" class="btn btn-warning btn-lg mt-3">Discover Now</a>
+      </div>
+    </section>
+
+    <!-- Wonders History Section -->
+    <section class="wonders-history py-5 " id="cards" >
+      <div class="container">
+        <h2 class="section-title text-center mb-5">History of 7 Wonders</h2>
+        <div class="row g-4">
+
+  <!-- Wonder 1 -->
+          <div class="col-md-6 col-lg-4 mx-auto">
+            <div class="card wonder-card h-100">
+              <img
+                src="../IMAGES/chichenitza p2.jpg"
+                class="card-img-top"
+                alt="Chichen Itza"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Chichen Itza (Mexico)</h5>
+                <p class="card-text">
+                  A large pre-Columbian city built by the Maya civilization,
+                  featuring the famous pyramid "El Castillo" dedicated to the
+                  serpent deity Kukulcan.
+                </p>
+                <a class="btn btn-primary" href="ChichenItza.html">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Wonder 2 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card wonder-card h-100">
+              <img
+                src="../IMAGES/gwc1g.jpg"
+                class="card-img-top"
+                alt="Great Wall of China"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Great Wall of China (China)</h5>
+                <p class="card-text">
+                  A series of fortifications built over centuries to protect
+                  China from invasions, stretching over 21,000 km across
+                  deserts, mountains, and plains.
+                </p>
+                 <a class="btn btn-primary" href="GWC.html">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Wonder 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card wonder-card h-100">
+              <img
+                src="../IMAGES/colosseom gradient1.jpg"
+                class="card-img-top"
+                alt="Colosseum"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Colosseum (Italy)</h5>
+                <p class="card-text">
+                  Built in Rome around 80 AD, the Colosseum is an ancient
+                  amphitheater where gladiators once fought for glory and
+                  survival.
+                </p>
+                <a class="btn btn-primary" href="Colosseum.html">View Details</a>
+              </div>
+            </div>
+          </div>
+<!-- Modal 1 -->
+<!-- Wonder 4 -->
+<div class="col-md-6 col-lg-4">
+  <div class="card wonder-card h-100">
+    <img
+      src="../IMAGES/CTR.jpg"
+      class="card-img-top"
+      alt="Christ the Redeemer"
+    />
+    <div class="card-body">
+      <h5 class="card-title">Christ the Redeemer (Brazil)</h5>
+      <p class="card-text">
+        Standing 30 meters tall atop Mount Corcovado in Rio de
+        Janeiro, Christ the Redeemer is one of the most famous
+        monuments in the world. Completed in 1931, it symbolizes peace
+        and Brazilian culture.
+      </p>
+
+      <!-- Trigger button -->
+      <button
+        type="button"
+        class="btn btn-primary"
+        data-bs-toggle="modal"
+        data-bs-target="#ctrModal"
+      >
+        View Details
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 1 -->
+<div class="modal fade" id="ctrModal" tabindex="-1" aria-labelledby="ctrModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title" id="ctrModalLabel">History of Christ the Redeemer (Brazil)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="../IMAGES/CTR.jpg" alt="Christ the Redeemer" class="img-fluid rounded mb-3" />
+
+        <p>
+          Christ the Redeemer, located in Rio de Janeiro, Brazil, was constructed between 1922 and 1931. 
+          The idea for the statue was first proposed in the 1850s, but the project gained momentum only in the early 20th century.
+        </p>
+
+        <p>
+          Designed by Brazilian engineer Heitor da Silva Costa and sculpted by French artist Paul Landowski, 
+          the statue stands 30 meters tall with arms stretching 28 meters wide. 
+          It is made of reinforced concrete and covered with soapstone tiles.
+        </p>
+
+        <p>
+          Today, it stands not only as a religious symbol of Christianity but also as a universal emblem of peace and unity, 
+          attracting millions of visitors every year.
+        </p>
+      </div>
+ 
+<div margin-top="30px">
+  <marquee direction="left" scrollamount="20" onmouseover="this.stop();" onmouseout="this.start();">
+    <div>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m13!1m8!1m3!1d235133.01552973868!2d-43.210555555556!3d-22.951944444444!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjLCsDU3JzA3LjAiUyA0M8KwMTInMzguMCJX!5e0!3m2!1sen!2s!4v1759179641256!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+       
+      </iframe>
+    </div>
+  </marquee>
+</div>
+
+
+
+
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Modal 2 -->
+<!-- Wonder 5 -->
+<div class="col-md-6 col-lg-4">
+  <div class="card wonder-card h-100">
+    <img
+      src="../IMAGES/MP.jpg"
+      class="card-img-top"
+      alt="Machu Picchu"
+    />
+    <div class="card-body">
+      <h5 class="card-title">Machu Picchu (Peru)</h5>
+      <p class="card-text">
+        This 15th-century Incan citadel in the Andes Mountains is a
+        marvel of ancient engineering and a UNESCO World Heritage
+        Site.
+      </p>
+
+      <!-- Trigger button -->
+      <button
+        type="button"
+        class="btn btn-primary"
+        data-bs-toggle="modal"
+        data-bs-target="#mpModal"
+      >
+        View Details
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 2-->
+<div class="modal fade" id="mpModal" tabindex="-1" aria-labelledby="mpModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+    
+      <div class="modal-header">
+        <h5 class="modal-title" id="mpModalLabel">History of Machu Picchu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="../IMAGES/MP.jpg" alt="Machu Picchu" class="img-fluid rounded mb-3" />
+
+        <p>
+          Machu Picchu, located high in the Andes Mountains of Peru, was built in the 15th century by the Inca emperor Pachacuti. 
+          It remained unknown to the outside world until American historian Hiram Bingham rediscovered it in 1911. 
+          The site features over 150 structures, including temples, residences, and terraces used for farming.
+        </p>
+
+        <p>
+          Historians believe it may have served as a royal estate or religious retreat. 
+          Remarkably, the stone structures were built without mortar, using precise stone-cutting methods that have survived earthquakes for centuries. 
+          Today, Machu Picchu is one of the most visited archaeological sites in the world and is listed among the New Seven Wonders of the World.
+        </p>
+      </div>
+      <div margin-top="30px">
+  <marquee direction="left" scrollamount="20" onmouseover="this.stop();" onmouseout="this.start();">
+    <div>
+     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3884.9874123519276!2d-72.54783702607645!3d-13.163193563689006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x916d9a5f89555555%3A0x3a10370ea4a01a27!2sHistoric%20Sanctuary%20of%20Machu%20Picchu!5e0!3m2!1sen!2s!4v1759180358624!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </marquee>
+</div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Modal 3-->
+<!-- Wonder 6 -->
+<div class="col-md-6 col-lg-4">
+  <div class="card wonder-card h-100">
+    <img src="../IMAGES/p1-1.jpg" class="card-img-top" alt="Petra" />
+    <div class="card-body">
+      <h5 class="card-title">Petra (Jordan)</h5>
+      <p class="card-text">
+        Known as the "Rose City," Petra was the capital of the
+        Nabatean Kingdom and is famous for its rock-cut architecture
+        and water conduit system.
+      </p>
+
+      <!-- Trigger button -->
+      <button
+        type="button"
+        class="btn btn-primary"
+        data-bs-toggle="modal"
+        data-bs-target="#petraModal"
+      >
+        View Details
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 3-->
+<div class="modal fade" id="petraModal" tabindex="-1" aria-labelledby="petraModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title" id="petraModalLabel">History of Petra (Jordan)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Wow/images/P.jpg" alt="Petra" class="img-fluid rounded mb-3" />
+
+        <p>
+          Petra, located in southern Jordan, was founded by the Nabateans around the 4th century BC. 
+          It became a major trading hub for spices, incense, and silk routes connecting Arabia, Egypt, and the Mediterranean.
+        </p>
+
+        <p>
+          The city is renowned for its structures carved directly into rose-colored sandstone cliffs, 
+          the most famous being <strong>Al-Khazneh
+          </p>
+  </div>
+
+<div margin-top="30px">
+  <marquee direction="left" scrollamount="20" onmouseover="this.stop();" onmouseout="this.start();">
+    <div>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d27552.52186594832!2d35.46255541615609!3d30.32066228191814!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15016930021ab6b1%3A0xe43a697bc3a3e0b9!2sWadi%20Musa%2C%20Jordan!5e0!3m2!1sen!2s!4v1759180421155!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </marquee>
+</div>
+  <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 4 -->
+<!-- Wonder 7 -->
+<div class="col-md-6 col-lg-4">
+  <div class="card wonder-card h-100">
+    <img
+      src="../IMAGES/TM.jpg"
+      class="card-img-top"
+      alt="Taj Mahal"
+    />
+    <div class="card-body">
+      <h5 class="card-title">Taj Mahal (India)</h5>
+      <p class="card-texty66">
+        Built in the 17th century by Mughal Emperor Shah Jahan, the
+        Taj Mahal is a symbol of eternal love and one of the finest
+        examples of Mughal architecture.
+      </p>
+
+      <!-- Trigger Button -->
+      <button
+        type="button"
+        class="btn btn-primary"
+        data-bs-toggle="modal"
+        data-bs-target="#tajModal"
+      >
+        View Details
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 4 -->
+<div class="modal fade" id="tajModal" tabindex="-1" aria-labelledby="tajModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title" id="tajModalLabel">History of Taj Mahal (India)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <img src="Wow/images/TM.jpg" alt="Taj Mahal" class="img-fluid rounded mb-3" />
+
+        <p>
+          The Taj Mahal, located in Agra, India, was commissioned by the Mughal Emperor Shah Jahan in 1632 
+          as a mausoleum for his beloved wife Mumtaz Mahal, who died during childbirth. 
+          It took around 22 years and over 20,000 workers to complete, involving artisans from India, Persia, and the Ottoman Empire.
+        </p>
+
+        <p>
+          Built entirely from white marble and decorated with precious gemstones, the Taj Mahal blends Persian, Islamic, and Indian architectural styles. 
+          The central dome, reflecting pool, and four surrounding minarets make it one of the most recognizable monuments in the world.
+        </p>
+
+        <p>
+          Today, it stands not only as a UNESCO World Heritage Site but also as an enduring symbol of love and devotion.
+        </p>
+      </div>
+
+<div margin-top="30px">
+  <marquee direction="left" scrollamount="20" onmouseover="this.stop();" onmouseout="this.start();">
+    <div>
+   <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3549.400402283311!2d78.039567274232!3d27.17514954876542!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39747121d702ff6d%3A0xdd2ae4803f767dde!2sTaj%20Mahal!5e0!3m2!1sen!2s!4v1759180592602!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </marquee>
+</div>
+ <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+    
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row">
+          <!-- About -->
+          <div class="col-md-4 mb-4">
+            <h5>About Us</h5>
+            <p>
+              7Wonders.org is your guide to explore the world’s most iconic
+              monuments. Discover history, culture, and the beauty of the New
+              Seven Wonders of the World.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="col-md-4 mb-4">
+            <h5>Quick Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-dec">Home</a></li>
+              <li><a href="#" class="text-dec">History</a></li>
+              <li><a href="#" class="text-dec">Booking</a></li>
+              <li><a href="#" class="text-dec">Feedback</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="col-md-4 mb-4">
+            <h5>Contact</h5>
+            <p><i class="fas fa-map-marker-alt"></i> New Karachi, Pakistan</p>
+            <p><i class="fas fa-envelope"></i> info@7wonders.org</p>
+            <p><i class="fas fa-phone"></i> +92 9876543210</p>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <hr />
+        <div class="text-center">
+          <p class="mb-0">© 2025 7Wonders.org | All Rights Reserved</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

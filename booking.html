@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script> 
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"rel="stylesheet"/>
+</head>
+<style>
+
+   /* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+  background: linear-gradient(135deg, #000000, #3d3d3d, #1a1a1a) !important;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.6);
+}
+
+/* Brand name */
+.navbar-brand {
+  font-family: 'Georgia', serif;
+  font-size: 28px;
+  font-weight: bold;
+  color: #f8f9fa !important;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #ffc107 !important; /* golden hover */
+}
+
+/* Navbar links */
+.navbar-nav .nav-link {
+  font-size: 18px;
+  margin-right: 15px;
+  color: #ddd !important;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Hover underline animation */
+.navbar-nav .nav-link::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #ffc107;
+  transition: width .3s;
+  margin-top: 3px;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #fff !important;
+}
+
+/* Active link */
+.navbar-nav .nav-link.active {
+  color: #ffc107 !important;
+  font-weight: bold;
+}
+
+/* Search bar input */
+.form-control {
+  border-radius: 20px;
+  padding: 8px 15px;
+  border: 1px solid #555;
+}
+
+.form-control:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(255, 193, 7, 0.7);
+  border-color: #ffc107;
+}
+
+/* Search button */
+.btn-outline-success {
+  border-radius: 20px;
+  border-color: #ffc107;
+  color: #ffc107;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-success:hover {
+  background-color: #ffc107;
+  color: #000;
+}
+
+    .booking-card {
+      background: white;
+      color: #333;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn-orange {
+      background-color: #ff6a00;
+      border: none;
+      color: white;
+      transition: 0.3s;
+    }
+
+    .btn-orange:hover {
+      background-color: #e65c00;
+      color: white;
+    }
+ /* Footer Section */
+.site-footer {
+  background: linear-gradient(135deg, #000000, #434343); /* same as navbar option 1 */
+  color: #ddd;
+  padding: 40px 0;
+  font-size: 15px;
+}
+
+.site-footer h5 {
+  color: #fff;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.site-footer p {
+  color: #bbb;
+  line-height: 1.6;
+}
+
+* Quick Links */
+.site-footer .list-unstyled li {
+  margin-bottom: 10px;
+}
+
+.site-footer .list-unstyled a {
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.site-footer .list-unstyled a:hover {
+  color: #ffc107; /* golden hover */
+}
+
+/* Contact Info Icons */
+.site-footer i {
+  color: #ffc107;
+  margin-right: 8px;
+}
+
+/* Social Icons */
+.site-footer .social-icons a {
+  color: #bbb;
+  font-size: 18px;
+  margin-right: 12px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.site-footer .social-icons a:hover {
+  color: #ffc107;
+  transform: scale(1.2);
+}
+
+/* Divider Line */
+.site-footer hr {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Bottom Text */
+.site-footer .text-center p {
+  color: #aaa;
+  margin-top: 15px;
+}
+
+</style>
+<body>
+
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">World Of Seven Wonders</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+       <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+         <li class="nav-item"><a class="nav-link" href="history.html">History</a></li>
+        <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+        <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+      </ul>
+
+      <!-- Search bar -->
+      <form class="d-flex" onsubmit="searching(); return false;">
+        <input class="form-control me-2" type="search" placeholder="Search..." id="text">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<div id="result" class="text-danger text-center mt-2"></div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  const products = {
+    "home": "home.html",
+    "about": "about.html",     
+    "contact": "contact.html",
+    "history": "history.html",
+    "feedback": "feedback.html",
+    "booking": "booking.html"
+  };
+
+  function searching() {
+    let input = document.getElementById("text").value.toLowerCase().trim();
+
+    if (products[input]) {
+      window.location.href = products[input];
+    } else {
+      document.getElementById("result").innerHTML = "Page NOT FOUND!";
+    }
+  }
+</script>
+
+
+<!-- Booking Section -->
+  <section class="booking-section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <h1 class="fw-bold">Plan Your Journey</h1>
+          <p class="lead">
+            Book your visit to one of the world’s wonders today.  
+            Experience history, culture, and breathtaking beauty like never before!
+          </p>
+          <br>
+              <video src="../IMAGES/vedio.mp4" width="500" height="280" controls type="mp4" style="border: 2px solid rgb(235, 167, 78); border-top-left-radius: 70px; border-bottom-right-radius: 70px;"> </video>        </div>
+
+        <!-- Right Side Booking Form -->
+        <div class="col-lg-6">
+          <div class="booking-card">
+            <h3 class="mb-4 text-center">Booking Form</h3>
+            <form id="bookingForm">
+              <!-- Name -->
+              <div class="mb-3">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="name" placeholder="Enter your name">
+              </div>
+
+              <!-- Email -->
+              <div class="mb-3">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" class="form-control" id="email" placeholder="Enter your email">
+              </div>
+
+              <!-- Date -->
+           <div class="mb-3">
+            <label for="date" class="form-label">Select Date</label>
+            <input type="date" class="form-control" id="date">
+            </div>
+
+            <script>
+            document.addEventListener("DOMContentLoaded", function() {
+          let today = new Date().toISOString().split("T")[0];  
+          document.getElementById("date").setAttribute("min", today);
+          });
+          </script>
+          
+              <!-- Wonder -->
+              <div class="mb-3">
+                <label for="wonder" class="form-label">Select Wonder</label>
+                <select class="form-select" id="wonder">
+                  <option value="">-- Select --</option>
+                  <option value="Taj Mahal">Taj Mahal</option>
+                  <option value="Great Wall of China">Great Wall of China</option>
+                  <option value="Petra">Petra</option>
+                  <option value="Machu Picchu">Machu Picchu</option>
+                </select>
+              </div>
+
+              <!-- Button -->
+              <div class="d-grid">
+                <button type="submit" class="btn btn-orange btn-lg">Confirm Booking</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+   <script>
+  document.addEventListener("DOMContentLoaded", function() {
+    document.getElementById("bookingForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      let name = document.getElementById("name").value.trim();
+      let email = document.getElementById("email").value.trim();
+      let date = document.getElementById("date").value;
+      let wonder = document.getElementById("wonder").value;
+
+      // ✅ Regex patterns
+      let nameRegex = /^[A-Za-z\s]{3,}$/;  
+      // at least 3 letters, only alphabets + spaces
+
+      let emailRegex = /^[\w.-]+@[\w.-]+\.\w{2,}$/;  
+      // standard email pattern (abc@xyz.com)
+
+      // Validation checks
+      if (!nameRegex.test(name)) {
+        alert("⚠️ Please enter a valid name (only letters, min 3 characters).");
+        return;
+      }
+
+      if (!emailRegex.test(email)) {
+        alert("⚠️ Please enter a valid email address.");
+        return;
+      }
+
+      if (date && wonder) {
+        alert(" Booking Confirmed!\n\nThank you " + name + 
+              " for booking your visit to " + wonder + 
+              " on " + date + ".\nConfirmation sent to: " + email);
+      } else {
+        alert(" Please fill all required fields before submitting.");
+      }
+    });
+  });
+</script>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script> 
+    
+<!-- Footer Section -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row">
+          <!-- About -->
+          <div class="col-md-4 mb-4">
+            <h5>About Us</h5>
+            <p>
+              7Wonders.org is your guide to explore the world’s most iconic
+              monuments. Discover history, culture, and the beauty of the New
+              Seven Wonders of the World.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="col-md-4 mb-4">
+            <h5>Quick Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-dec">Home</a></li>
+              <li><a href="#" class="text-dec">History</a></li>
+              <li><a href="#" class="text-dec">Booking</a></li>
+              <li><a href="#" class="text-dec">Feedback</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="col-md-4 mb-4">
+            <h5>Contact</h5>
+            <p><i class="fas fa-map-marker-alt"></i> New Karachi, Pakistan</p>
+            <p><i class="fas fa-envelope"></i> info@7wonders.org</p>
+            <p><i class="fas fa-phone"></i> +92 9876543210</p>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <hr />
+        <div class="text-center">
+          <p class="mb-0">© 2025 7Wonders.org | All Rights Reserved</p>
+        </div>
+      </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Travel Agency - Contact Us</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script> 
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"rel="stylesheet"/>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+ .navbar {
+  background: linear-gradient(135deg, #000000, #3d3d3d, #1a1a1a) !important;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.6);
+}
+
+/* Brand name */
+.navbar-brand {
+  font-family: 'Georgia', serif;
+  font-size: 28px;
+  font-weight: bold;
+  color: #f8f9fa !important;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #ffc107 !important; /* golden hover */
+}
+
+/* Navbar links */
+.navbar-nav .nav-link {
+  font-size: 18px;
+  margin-right: 15px;
+  color: #ddd !important;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Hover underline animation */
+.navbar-nav .nav-link::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #ffc107;
+  transition: width .3s;
+  margin-top: 3px;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #fff !important;
+}
+
+/* Active link */
+.navbar-nav .nav-link.active {
+  color: #ffc107 !important;
+  font-weight: bold;
+}
+
+/* Search bar input */
+.form-control {
+  border-radius: 20px;
+  padding: 8px 15px;
+  border: 1px solid #555;
+}
+
+.form-control:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(255, 193, 7, 0.7);
+  border-color: #ffc107;
+}
+
+/* Search button */
+.btn-outline-success {
+  border-radius: 20px;
+  border-color: #ffc107;
+  color: #ffc107;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-success:hover {
+  background-color: #ffc107;
+  color: #000;
+}
+
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      height: 280px;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 0 10px;
+      overflow: hidden;
+      background: #000; /* fallback background */
+    }
+
+    .hero h2 {
+      font-size: 20px;
+      font-weight: 300;
+      z-index: 10;
+      position: relative;
+      margin-bottom: 10px;
+      text-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+    }
+
+    /* Carousel styles */
+    .carousel {
+      height: 100px;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 280px;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .carousel img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      position: absolute;
+      top: 0;
+      left: 100%;
+      opacity: 0;
+      transition: left 0.8s ease, opacity 0.8s ease;
+    }
+
+    .carousel img.active {
+      left: 0;
+      opacity: 1;
+      position: relative;
+    }
+
+    /* Contact Section */
+    .contact-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      padding: 40px;
+      background: #fff;
+      position: relative;
+      z-index: 2;
+    }
+
+    .contact-box h3 {
+      margin-bottom: 15px;
+      color: #0a2c66;
+      font-size: 20px;
+    }
+
+    .contact-box p {
+      font-size: 14px;
+      color: #444;
+    }
+
+    .contact-info p {
+      margin-bottom: 10px;
+    }
+
+    /* Form */
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: none;
+      height: 100px;
+    }
+
+    button {
+      background: #fca311;
+      color: #fff;
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff8800;
+    }
+
+    #formMessage {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    /* Footer Section */
+.site-footer {
+  background: linear-gradient(135deg, #000000, #434343); /* same as navbar option 1 */
+  color: #ddd;
+  padding: 40px 0;
+  font-size: 15px;
+}
+
+.site-footer h5 {
+  color: #fff;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.site-footer p {
+  color: #bbb;
+  line-height: 1.6;
+}
+
+/* Quick Links */
+.site-footer .list-unstyled li {
+  margin-bottom: 10px;
+}
+/* Quick Links */
+.site-footer .list-unstyled li {
+  margin-bottom: 10px;
+}
+
+.site-footer .list-unstyled a {
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.site-footer .list-unstyled a:hover {
+  color: #ffc107; /* golden hover */
+}
+
+/* Contact Info Icons */
+.site-footer i {
+  color: #ffc107;
+  margin-right: 8px;
+}
+
+/* Social Icons */
+.site-footer .social-icons a {
+  color: #bbb;
+  font-size: 18px;
+  margin-right: 12px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.site-footer .social-icons a:hover {
+  color: #ffc107;
+  transform: scale(1.2);
+}
+
+/* Divider Line */
+.site-footer hr {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Bottom Text */
+.site-footer .text-center p {
+  color: #aaa;
+  margin-top: 15px;
+}
+ </style>
+</head>
+<body>
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold fs-4" href="#">World of Seven Wonders</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="history.html">History</a></li>
+        <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+        <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+
+
+      </ul>
+
+      <!-- Search bar -->
+      <form class="d-flex" onsubmit="searching(); return false;">
+        <input class="form-control me-2" type="search" placeholder="Search..." id="text">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<div id="result" class="text-danger text-center mt-2"></div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  const products = {
+     "home": "home.html",
+    "about": "about.html",
+    "contact": "contact.html",
+    "history": "history.html",
+    "feedback": "feedback.html",
+    "booking": "booking.html"
+  };
+
+  function searching() {
+    let input = document.getElementById("text").value.toLowerCase().trim();
+    if (products[input]) {
+      window.location.href = products[input];
+    } else {
+      document.getElementById("result").innerHTML = "Page NOT FOUND!";
+    }
+  }
+</script>
+  <!-- Hero -->
+  <section class="hero">
+    <h2>"Your Journey Starts Here"<h2> Explore the Seven Wonders of the World with us contact our team today</h2></h2>
+      
+    <div class="carousel">
+      <img
+        src= "../IMAGES/co1.jpg"
+        alt="Travel Image 1"
+        class="active"
+      />
+      <img
+        src="../IMAGES/co7.jpg"
+        alt="Travel Image 2"
+      />
+      <img
+        src="../IMAGES/co5.jpg"
+        alt="Travel Image 3"
+      />
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-container">
+    <div class="contact-box">
+      <h3>Contact Agency</h3>
+      <p>
+        There are many variations of passages of Lorem Ipsum available, but the
+        majority have suffered alteration in some form by injected humour, or
+        randomized words which don’t look even slightly believable.
+      </p>
+    </div>
+
+    <div class="contact-box contact-info">
+      <h3>Our Contacts</h3>
+      <p><strong>Address:</strong> 120 E 87th Street, New York</p>
+      <p><strong>Phone:</strong> <span style="color:#fca311;">1-800-987-9898</span></p>
+      <p><strong>Email:</strong> info@domain-name.com</p>
+    </div>
+
+    <div class="contact-box">
+      <h3>Any Questions?</h3>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <textarea id="message" placeholder="Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="formMessage"></p>
+    </div>
+  </section>
+
+ <!-- Footer Section -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row">
+          <!-- About -->
+          <div class="col-md-4 mb-4">
+            <h5>About Us</h5>
+            <p>
+              7Wonders.org is your guide to explore the world’s most iconic
+              monuments. Discover history, culture, and the beauty of the New
+              Seven Wonders of the World.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="col-md-4 mb-4">
+            <h5>Quick Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-dec">Home</a></li>
+              <li><a href="#" class="text-dec">History</a></li>
+              <li><a href="#" class="text-dec">Booking</a></li>
+              <li><a href="#" class="text-dec">Feedback</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="col-md-4 mb-4">
+            <h5>Contact</h5>
+            <p><i class="fas fa-map-marker-alt"></i> New Karachi, Pakistan</p>
+            <p><i class="fas fa-envelope"></i> info@7wonders.org</p>
+            <p><i class="fas fa-phone"></i> +92 9876543210</p>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <hr />
+        <div class="text-center">
+          <p class="mb-0">© 2025 7Wonders.org | All Rights Reserved</p>
+        </div>
+      </div>
+    </footer>
+  <!-- JavaScript Validation with Regex -->
+  <script>
+    // Carousel JS
+    const slides = document.querySelectorAll(".carousel img");
+    let currentIndex = 0;
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.classList.toggle("active", i === index);
+      });
+    }
+
+    function nextSlide() {
+      currentIndex = (currentIndex + 1) % slides.length;
+      showSlide(currentIndex);
+    }
+
+    setInterval(nextSlide, 3000);
+
+    // Form Validation
+    document
+      .getElementById("contactForm")
+      .addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        let name = document.getElementById("name").value.trim();
+        let email = document.getElementById("email").value.trim();
+        let message = document.getElementById("message").value.trim();
+        let formMessage = document.getElementById("formMessage");
+
+        // Regular Expressions
+        let nameRegex = /^[A-Za-z ]{3,30}$/; // Only letters & spaces (3-30 chars)
+        let emailRegex = /^[a-zA-Z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/; // Simple email check
+        let msgRegex = /^.{5,500}$/; // Message 5-500 chars
+
+        if (!nameRegex.test(name)) {
+          formMessage.style.color = "red";
+          formMessage.textContent =
+            "❌ Please enter a valid name (3-30 letters).";
+          return;
+        }
+
+        if (!emailRegex.test(email)) {
+          formMessage.style.color = "red";
+          formMessage.textContent = "❌ Please enter a valid email address.";
+          return;
+        }
+
+        if (!msgRegex.test(message)) {
+          formMessage.style.color = "red";
+          formMessage.textContent =
+            "❌ Message must be between 5 and 500 characters.";
+          return;
+        }
+
+        formMessage.style.color = "green";
+        formMessage.textContent = "✅ Message sent successfully!";
+        document.getElementById("contactForm").reset();
+      });
+  </script>
+</body>
+</html>

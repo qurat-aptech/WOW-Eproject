@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+                    <link rel="shortcut icon" href="Wow/images/title.png" type="image/x-icon">
+
+
+
+<!-- Font Awesome CDN for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!--bootsrap links-->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+<!-- External CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+    
+
+
+     <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+
+    <!-- Logo (Left) -->
+   <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="Wow/images/Black Personal Name Initials Typography Logo Design.png" alt="Logo" width="80"  height="80"  class="d-inline-block align-text-top me-2" style="border-radius: 50%; object-fit: cover;">
+   
+   
+    </a>
+
+
+    <!-- Mobile Toggle Button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Content -->
+    <div class="collapse navbar-collapse" id="navbarContent">
+
+      <!-- Links in Center -->
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+
+    
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+
+        
+        <li class="nav-item">
+          <a class="nav-link" href="#">Booking</a>
+        </li>
+
+        
+        <li class="nav-item">
+          <a class="nav-link" href="woww.html">History</a>
+        </li>
+
+        
+        <li class="nav-item">
+          <a class="nav-link" href="#">Feedback</a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+      </ul>
+
+      <!-- Search on Right -->
+      <!-- <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search">
+        <button class="btn btn-outline-light" type="submit">Search</button>
+      </form> -->
+
+
+<!-- Search on Right -->
+<form class="d-flex" role="search" id="searchForm">
+  <input class="form-control me-2" type="search" placeholder="Search" id="searchInput">
+  <button class="btn btn-outline-light" type="submit">Search</button>
+</form>
+
+<script>
+  document.getElementById("searchForm").addEventListener("submit", function(e) {
+    e.preventDefault(); // Stop normal form submission
+
+    let query = document.getElementById("searchInput").value.toLowerCase().trim();
+
+    // Define keywords and their target pages
+    let pages = {
+      "history": "woww.html",
+      "chichenitza": "Chichenitza.html",
+      "petra": "petra.html",
+      "machu picchu": "machu.html",
+      "christ the redeemer": "ctr.html",
+      "about": "about.html",
+      "contact": "contact.html",
+      "colosseum":"Colosseum.html",
+      "about":"",
+      "booking":"",
+      "feedback":"",
+      "great wall of china":"GWC.html",
+      "":"",
+      "":"",
+    };
+
+    if (pages[query]) {
+      window.location.href = pages[query];  // Redirect to matched page
+    } else {
+      alert("Page not found!");
+    }
+  });
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+  </div>
+</nav>
+
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</header>
+
+ <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 80vh; /* height fix karne ke liye, screen ka 60% */
+      background: 
+        linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("Wow/images/GWC1.JPG") no-repeat center center;
+      background-size: cover; /* responsive bana dega */
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin: 0;
+      font-weight: bold;
+    }
+
+    .hero p {
+      font-size: 1rem;
+      margin: 8px 0 0;
+      letter-spacing: 1px;
+    }
+
+    /* Responsive text sizes */
+    @media (max-width: 768px) {
+      .hero {
+        height: 50vh;
+        padding: 20px;
+      }
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .hero p {
+        font-size: 0.9rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero {
+        height: 40vh;
+      }
+      .hero h1 {
+        font-size: 1.5rem;
+      }
+      .hero p {
+        font-size: 0.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <div>
+      <h1> GREAT WALL OF CHINA</h1>
+      <p>"A wall that guarded a nation — and became a wonder for the world."</p>
+    </div>
+  </div>
+
+<p style="text-align: justify; margin-top: 20px;">The Great Wall of China (traditional Chinese: 萬里長城; simplified Chinese: 万里长城; pinyin: Wànlǐ Chángchéng, literally "ten thousand li long wall") is a series of fortifications in China. They were built across the historical northern borders of ancient Chinese states and Imperial China as protection against various nomadic groups from the Eurasian Steppe. The first walls date to the 7th century BC; these were joined together in the Qin dynasty.[4][5] Successive dynasties expanded the wall system; the best-known sections were built by the Ming dynasty (1368–1644).
+<br>
+To aid in defense, the Great Wall utilized watchtowers, troop barracks, garrison stations, signaling capabilities through the means of smoke or fire, and its status as a transportation corridor. Other purposes of the Great Wall have included border controls (allowing control of immigration and emigration, and the imposition of duties on goods transported along the Silk Road), and the regulation of trade.[6]
+The collective fortifications constituting the Great Wall stretch from Liaodong in the east to Lop Lake in the west, and from the present-day Sino–Russian border in the north to Tao River in the south: an arc that roughly delineates the edge of the Mongolian steppe, spanning 21,196.18 km (13,170.70 mi) in total.[7][3] It is a UNESCO World Heritage Site, and was voted one of the New 7 Wonders of the World in 2007.[8][9] Today, the defensive system of the Great Wall is recognized as one of the most impressive architectural feats in history.[10]
+</p>
+
+<div style="display: flex; flex-wrap: wrap; padding: 10px; gap: 20px;">
+    <div style="flex: 1 1 300px;">
+        <img src="Wow/images/gwcp1.jpg" alt="" style="width: 100%; height: 300px; max-width: 300px;" >
+    </div>
+
+
+    <div style="margin-left: -700px;margin-top: -50px; flex: 1 1 300px;">
+  <h1 style="font-weight: bold; margin-top: 20px;">Name
+</h1>
+<p >________________________________________________________________________________________________________________</p>
+   <p style="text-align: justify; ">
+ The collection of fortifications known as the Great Wall of China has historically had a number of different names in both Chinese and English.
+ <br>
+In Chinese histories, the term "Long Wall(s)" (t 長城, s 长城, Chángchéng) appears in Sima Qian's Records of the Grand Historian, where it referred both to the separate great walls built between and north of the Warring States and to the more unified construction of the First Emperor.[11] The Chinese character 城, meaning city or fortress, is a phono-semantic compound of the "earth" radical 土 and phonetic 成, whose Old Chinese pronunciation has been reconstructed as *deŋ.[12] It originally referred to the rampart which surrounded traditional Chinese cities and was used by extension for these walls around their respective states; today, however, it is more commonly used to mean "city".[13]
+The longer Chinese name "Ten-Thousand Mile Long Wall" (t 萬里長城, s 万里长城, Wànlǐ Chángchéng) came from Sima Qian's description of it in the Records, though he did not name the walls themselves as such. The AD 493 Book of Song quotes the frontier general Tan Daoji referring to "the long wall of 10,000 miles", closer to the modern name, but the name rarely features in pre-modern times otherwise.[14]
+ </p>
+    </div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; padding: 10px; gap: 20px;">
+  <div  style="margin-top: 10px; flex: 1 1 300px;" >
+  <p> The traditional Chinese mile (里, lǐ) was an often irregular distance that was intended to show the length of a standard village and varied with terrain but was usually standardized at distances around a third of an English mile (540 m).[15] However, this use of "ten-thousand" (wàn) is figurative in a similar manner to the Greek and English myriad and simply means "innumerable" or "immeasurable".[16]
+
+Because of the wall's association with the First Emperor's supposed tyranny, the Chinese dynasties after Qin usually avoided referring to their own additions to the wall by the name "Long Wall".[17] Instead, various terms were used in medieval records, including "frontier(s)" (塞, Sài),[18] "rampart(s)" (垣, Yuán),[18] "barrier(s)" (障, Zhàng),[18] "the outer fortresses" (外堡, Wàibǎo),[19] and "the border wall(s)" (t 邊牆, s 边墙, Biānqiáng).[17] Poetic and informal names for the wall included "the Purple Frontier" (紫塞, Zǐsài)[20] and "the Earth Dragon" (t 土龍, s 土龙, Tǔlóng).[21] Only during the Qing period did "Long Wall" become the catch-all term to refer to the many border walls regardless of their location or dynastic origin, equivalent to the English "Great Wall</p>
+</div>
+<div style=" flex: 1 1 300px; ">
+        <img src="Wow/images/p1-1.jpg" alt="" style="width: 100%; height: 300px; max-width: 300px;" >
+        <img src="Wow/images/p1-11.jpg" alt="" style="width: 100%; height: 300px; max-width: 300px;" >
+    </div>
+</div>
+</div>
+
+
+<div style="display: flex; flex-wrap: wrap; padding: 10px; gap: 20px;">
+    <div style="flex: 1 1 300px; margin-top: -20px;">
+        <img src="Wow/images/p1-2.jpg" alt="" style="width: 250px; height: 250px; margin-right: 100px;" >
+    </div>
+</div>
+<div >
+ <p style="margin-left: 10px;"> </p>
+</div>
+    <div style="margin-left: 300px; margin-top: -300px; padding-bottom: 70px; ">
+  
+   <p style="text-align: justify; margin-top: 50px;">
+Sections of the wall in south Gobi Desert and Mongolian steppe are sometimes referred to as "Wall of Genghis br Khan",br even though Genghis Khan did not construct any walls or permanent defense lines himself.[23]
+
+The current English name evolved from accounts of "the Chinese wall" from early modern European travelers.[22] By the nineteenth century,[22] "the Great Wall of China" had become standard in English and French, although other European languages such as German continue to refer to it as "the Chinese wall".[16]
+The name Mongolia means the "Land of the Mongols" in Latin. The Mongolian word "Mongol" (монгол) is of uncertain etymology. Sükhbataar (1992) and de la Vaissière (2021) proposed it being a derivation from Mugulü, the 4th-century founder of the Rouran Khaganate,[16] first attested as the 'Mungu',[17] (Chinese: 蒙兀, Modern Chinese Měngwù, Middle Chinese Muwngu),[18] a branch of the Shiwei in an 8th-century Tang dynasty list of northern tribes, presumably related to the Liao-era Mungku[17] (Chinese: 蒙古, Modern Chinese Měnggǔ, Middle Chinese MuwngkuX).[19]
+ </p>
+    </div>
+
+
+
+<div style="display: flex; flex-wrap: wrap; padding: 10px; gap: 20px;">
+ 
+    <div style="flex: 1 1 300px;">
+        <h1 style="font-weight: bold;">History</h1>
+        <p>_______________________________________________________________________________________________</p>
+        <h4 style="text-align: center;">Main article: History of the Great Wall of China</h4>
+        <h2 style="text-align: left">Early walls</h2>
+        <p style="margin-top: -20px;">Further information: Great Wall of Qi</p>
+        <p style="text-align: justify;">
+The Chinese were already familiar with the techniques of wall-building by the time of the Spring and Autumn period between the 8th and 5th centuries BC.[24] During this time and the subsequent Warring States period, the states of Qin, Wei, Zhao, Qi, Han, Yan, and Zhongshan all constructed extensive fortifications to defend their own borders.[25][26] Built to withstand the attack of small arms such as swords and spears, these walls were made mostly of stone or by stamping earth and gravel between board frames.
+
+
+The Great Wall of the Han is the longest of all walls, from Mamitu, near Yumenguan, to Liaodong.
+The state of Qin emerged victorious in 221 BC; its ruler, now the First Emperor of a unified China, intended to centralize rule and prevent the resurgence of feudal lords; in doing so, he ordered the destruction of the sections of the walls that divided his empire among the former states. To position the empire against the Xiongnu people from the north, however, he ordered the building of new walls to connect the remaining fortifications along the northern frontier. "Build and move on" was a central guiding principle in constructing the wall, implying that the Chinese were not erecting a permanently fixed border.[27]
+        </p>
+    </div>
+       <div style="flex: 1 1 300px; margin-top: 100px; ">
+        <img src="Wow/images/GreatWallmap.png" alt="" style="width: 100%; height: 450px; " textalign="center"  margin-botom="20p">
+    </div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; padding: 10px; gap: 20px;">
+ 
+    <div style="margin-left: 400px; margin-top: 20px; margin-bottom: -30px;">
+    
+        <p style="text-align: justify;  ">
+The Chinese were already familiar with the techniques of wall-building by the time of the Spring and Autumn period between the 8th and 5th centuries BC.[24] During this time and the subsequent Warring States period, the states of Qin, Wei, Zhao, Qi, Han, Yan, and Zhongshan all constructed extensive fortifications to defend their own borders.[25][26] Built to withstand the attack of small arms such as swords and spears, these walls were made mostly of stone or by stamping earth and gravel between board frames.
+
+
+The Great Wall of the Han is the longest of all walls, from Mamitu, near Yumenguan, to Liaodong.
+The state of Qin emerged victorious in 221 BC; its ruler, now the First Emperor of a unified China, intended to centralize rule and prevent the resurgence of feudal lords; in doing so, he ordered the destruction of the sections of the walls that divided his empire among the former states. To position the empire against the Xiongnu people from the north, however, he ordered the building of new walls to connect the remaining fortifications along the northern frontier. "Build and move on" was a central guiding principle in constructing the wall, implying that the Chinese were not erecting a permanently fixed border.[27]
+        </p>
+    
+</div>
+</div>
+       <div style="margin-top: -250px;" >
+        <img src="Wow/images/map2.png" alt="" style="width: 30%; height: 300px; " textalign="center"  margin-botom="20p">
+    </div>
+
+<div style="display: flex; flex-wrap: wrap; padding: 10px; gap: 20px;">
+  <div style="flex: 1 1 300px;">
+    <img src="Wow/images/h3.jpg" style="width:350px ; height: 330px;" >
+  </div>
+</div>
+
+<div>
+  <p style="text-align: justify; margin-left: 400px; margin-top: -300px;">
+    
+Transporting the large quantity of materials required for construction was difficult, so builders always tried to use local resources; stone was used in montane areas, while rammed earth was used while building in the plains. There are no surviving historical records indicating the exact length and course of the Qin walls, as most of the ancient walls have eroded away over the centuries, and very few sections remain today. Later, the Han, the Northern dynasties and the Sui all repaired, rebuilt, or expanded sections of the Great Wall at great cost to defend themselves against northern invaders.[28][29] The Tang and Song dynasties did not undertake any significant effort in the region.[29] Dynasties founded by non-Han ethnic groups also built border walls: the Xianbei-ruled Northern Wei, the Khitan-ruled Liao, Jurchen-led Jin and the Tangut-established Western Xia, who ruled vast territories over Northern China throughout centuries, all constructed defensive walls, albeit being further north—reaching into the environs of present-day Mongolia—than Han-built fortifications.[30]
+<br>
+
+  </p>
+<p style="text-align: justify; margin-top: 100px;">During the mid–15th century, the Ming also built a so-called "Liaodong Wall". It enclosed the agricultural heartland of the Liaodong province, protecting it against potential incursions by Jurchen-Mongol Oriyanghan from the northwest and the Jianzhou Jurchens from the north. While stones and tiles were sometimes used here, it was otherwise simply an earth dike with moats on both sides.[34]
+
+Towards the end of the Ming, the Great Wall helped defend the empire against the Manchu invasions that began around 1600. Even after the loss of all of Liaodong, the Ming army held the heavily fortified Shanhai Pass, preventing the Manchus from conquering the Chinese heartland. The Manchus were finally able to cross the Great Wall in 1644, after Beijing had already fallen to Li Zicheng's short-lived Shun dynasty. Before this time, the Manchus had crossed the Great Wall multiple times to raid, but this time it was for conquest. The gates at Shanhai Pass were opened on May 25 by the commanding Ming general, Wu Sangui, who formed an alliance with the Manchus, hoping to use the Manchus to expel the rebels from Beijing.[35] The Manchus quickly seized Beijing instead, and eventually defeated both the Shun dynasty and the remaining Ming resistance, consolidating the rule of the Qing dynasty over all of China proper.[36]</p>
+</div>
+
+
+
+<div style="display: flex; flex-wrap: wrap; padding: 10px; gap: 20px;">
+    
+
+
+    <div style="flex: 1 1 300px;">
+  <h1 style="font-weight: bold;">Location
+</h1>
+<p>_______________________________________________________________________________________________</p>
+   <p style="text-align: justify;">
+
+According to records and field investigations, the Great Wall of China was scattered in 16 provinces, cities and autonomous regions, such as Shandong, Henan, Hebei, Inner Mongolia, Shanxi, Shaanxi, Gansu, Liaoning, Ningxia, Beijing, Tianjin, Xinjiang, Heilongjiang, Qinghai, Jilin and Hubei. Most of the Great Wall of the Qin Dynasty ceased to exist because of the natural weathering in over 2000 years. Nowadays, the Great Wall for tourism often refers to the Great Wall of Ming Dynasty located in Beijing and its surrounding areas.
+Since the first Great Wall has been built in Pre-Qin Dynasty (771 BC - 221 BC), the great wall construction process never ceased in the following dynasties for over 2000 years. Most of the Great Walls have been built in the northern China and central plains. Even we could hardly trace back the complete figure of the great wall in every dynasty, the one still remained, such as the Great Wall of Ming Dynasty in Beijing, is telling us how gorgeous they were.
+<br>
+Qin Dynasty (221 BC - 207 BC): From today's Gansu Provinc in the west and to the eastern end of Datong River in the north Korea, and it passed through Gansu, Ningxia, Shaanxi, Inner Mongolia, Hebei and Liaoning provinces.
+<br>
+Han Dynasty (202 BC - 8 AD): From the northern edge of Tarim Basin in Xinjiang in the west to the eastern border of the Yalu River between China and north Korea. It crosses seven provinces and regions in northern China through Xinjiang, Gansu, Ningxia, Shaanxi, Inner Mongolia, Hebei and Liaoning.
+ </p>
+    </div>
+<div style="margin-top:80px ;">
+        <img src="Wow/images/map3.png" alt="" style="width: 100%; height: 300px; " >
+    </div>
+</div>
+
+<div margin-top="30px">
+  <marquee direction="left" scrollamount="20" onmouseover="this.stop();" onmouseout="this.start();">
+    <div>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3036.958957464021!2d116.57037489999999!3d40.431907700000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35f121d7687f2ccf%3A0xd040259b950522df!2sGreat%20Wall%20of%20China!5e0!3m2!1sen!2s!4v1758994547524!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      
+      </iframe>
+    </div>
+  </marquee>
+</div>
+
+
+
+<h1 style=" text-align: center; margin-top:  20px; margin-bottom: 20px;">Photograph gallery</h1>
+      
+</head>
+<body>
+  
+
+  <div class="gallery-row">
+    
+    <div class="gallery-item">
+      <img src="Wow/images/gwc1g.jpg" alt="Temple">
+      <div class="caption">The Great Wall at Badaling</div>
+    </div>
+    <div class="gallery-item">
+      <img src="Wow/images/gwc2.jpg" alt="Stone Ring">
+      <div class="caption">The Great Wall at dawn</div>
+    </div>
+  </div>
+
+  <div class="gallery-row">
+    <div class="gallery-item">
+      <img src="Wow/images/gwc3.jpg" alt="Platform">
+      <div class="caption">The Juyongguan area of the Great Wall accepts numerous tourists each day.</div>
+    </div>
+    <div class="gallery-item">
+      <img src="Wow/images/gwc4.jpg" alt="Kukulkan">
+      <div class="caption">Remains of Beacon tower, near Yumenguan, 2011</div>
+    </div>
+    <div class="gallery-item">
+      <img src="Wow/images/gwc5.jpg" alt="Mosaic mask">
+      <div class="caption">"The First Mound" – at Jiayu Pass, the western terminus of the Ming wall</div>
+    </div>
+     <div class="gallery-item">
+      <img src="Wow/images/gwc6.jpg" alt="Mosaic mask">
+      <div class="caption">The Great Wall near Jiayu Pass, Qilian Mountains in behind</div>
+    </div>
+   <div class="gallery-item">
+      <img src="Wow/images/gwc7.jpg" alt="Mosaic mask">
+      <div class="caption">Ming Great Wall remnant, near Yinchuan</div>
+    </div>
+    <div class="gallery-item">
+      <img src="Wow/images/gwc8.jpg" alt="Mosaic mask">
+      <div class="caption">The Great Wall remnant at Yulin</div>
+    </div>
+  </div>
+  
+    <!-- Footer Section -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row">
+          <!-- About -->
+          <div class="col-md-4 mb-4">
+            <h5>About Us</h5>
+            <p>
+              7Wonders.org is your guide to explore the world’s most iconic
+              monuments. Discover history, culture, and the beauty of the New
+              Seven Wonders of the World.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="col-md-4 mb-4">
+            <h5>Quick Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-dec">Home</a></li>
+              <li><a href="#" class="text-dec">History</a></li>
+              <li><a href="#" class="text-dec">Booking</a></li>
+              <li><a href="#" class="text-dec">Feedback</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="col-md-4 mb-4">
+            <h5>Contact</h5>
+            <p><i class="fas fa-map-marker-alt"></i> New Karachi, Pakistan</p>
+            <p><i class="fas fa-envelope"></i> info@7wonders.org</p>
+            <p><i class="fas fa-phone"></i> +92 9876543210</p>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <hr />
+        <div class="text-center">
+          <p class="mb-0">© 2025 7Wonders.org | All Rights Reserved</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
